@@ -131,12 +131,6 @@ export function RegistrationSection() {
             </a>
           </div>
 
-          {isFull && (
-            <p className="font-tech text-[10px] tracking-[0.26em] text-[#e3c691] uppercase">
-              All 20 team slots are currently filled
-            </p>
-          )}
-
           <div className="flex flex-wrap items-center justify-center gap-5 font-mono text-[10px] tracking-[0.2em] text-[#BFC6C5]/60 uppercase">
             <span className="inline-flex items-center gap-1.5">
               <ShieldCheck className="h-3.5 w-3.5 text-[#00D878]/80" />
