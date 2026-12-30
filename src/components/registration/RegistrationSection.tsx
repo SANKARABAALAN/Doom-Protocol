@@ -115,31 +115,26 @@ export function RegistrationSection() {
           )}
         </div>
 
-        {/* PROMINENT COMMON REGISTER NOW BUTTON (ABOVE Theatre Visualization) */}
+        {/* PROMINENT COMMON REGISTER NOW BUTTON (Always visible even when 20/20 are filled) */}
         <div className="mt-10 flex flex-col items-center gap-4">
-          {isFull ? (
-            <div className="chamfer-sm border border-[#9A7841]/70 bg-[#0d100e] px-10 py-4 text-center">
-              <p className="font-display text-lg font-bold tracking-[0.26em] text-[#00D878] uppercase sm:text-xl">
-                ARENA FULL
-              </p>
-              <p className="mt-1 font-mono text-[10px] tracking-[0.22em] text-[#BFC6C5]/65 uppercase">
-                All 20 team slots are permanently locked
-              </p>
-            </div>
-          ) : (
-            <div className="energy-button-wrap chamfer-sm group transition-transform duration-300 hover:-translate-y-0.5 hover:shadow-[0_0_40px_rgba(0,216,120,0.38)]">
-              <a
-                href={registerHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => doomAudio.playActivationPulse()}
-                onMouseEnter={() => doomAudio.playHoverTick()}
-                className="chamfer-sm relative z-10 inline-flex items-center gap-3.5 bg-gradient-to-b from-[#0b1913] to-[#040a07] px-10 py-4 font-display text-base font-bold tracking-[0.28em] text-[#e6fff3] uppercase transition-colors group-hover:from-[#0e261b] group-hover:to-[#04100b] sm:px-14 sm:py-5 sm:text-lg"
-              >
-                <span>Register Now</span>
-                <ArrowUpRight className="h-5 w-5 text-[#00D878] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-              </a>
-            </div>
+          <div className="energy-button-wrap chamfer-sm group transition-transform duration-300 hover:-translate-y-0.5 hover:shadow-[0_0_40px_rgba(0,216,120,0.38)]">
+            <a
+              href={registerHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => doomAudio.playActivationPulse()}
+              onMouseEnter={() => doomAudio.playHoverTick()}
+              className="chamfer-sm relative z-10 inline-flex items-center gap-3.5 bg-gradient-to-b from-[#0b1913] to-[#040a07] px-10 py-4 font-display text-base font-bold tracking-[0.28em] text-[#e6fff3] uppercase transition-colors group-hover:from-[#0e261b] group-hover:to-[#04100b] sm:px-14 sm:py-5 sm:text-lg"
+            >
+              <span>Register Now</span>
+              <ArrowUpRight className="h-5 w-5 text-[#00D878] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            </a>
+          </div>
+
+          {isFull && (
+            <p className="font-tech text-[10px] tracking-[0.26em] text-[#e3c691] uppercase">
+              All 20 team slots are currently filled
+            </p>
           )}
 
           <div className="flex flex-wrap items-center justify-center gap-5 font-mono text-[10px] tracking-[0.2em] text-[#BFC6C5]/60 uppercase">
