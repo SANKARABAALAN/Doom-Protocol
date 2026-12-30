@@ -11,7 +11,7 @@ export function RegistrationSection() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  const registerHref = EVENT_CONFIG.googleFormUrl || "/register";
+  const registerHref = EVENT_CONFIG.googleFormUrl;
 
   const fetchCapacity = useCallback(async (silent = false) => {
     if (!silent) setLoading(true);

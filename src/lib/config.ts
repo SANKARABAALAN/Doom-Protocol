@@ -9,13 +9,12 @@ export const EVENT_CONFIG = {
   footerEntry: "FREE ENTRY",
   credit: "ENGINEERED BY THE MINDS BEHIND THE EXPERIENCE",
   /**
-   * Configurable Google Form URL.
-   * Leave empty in local/trial mode to open the built-in `/register` Trial Form
-   * (mirroring the Google Form schema & syncing live to the 20-seat Arena Theatre).
-   * Once you deploy `google-apps-script/Code.gs`, set NEXT_PUBLIC_GOOGLE_FORM_URL
-   * in `.env.local` to your generated Google Form URL.
+   * Official Google Form URL for team registrations.
+   * Can still be overridden via NEXT_PUBLIC_GOOGLE_FORM_URL in `.env.local` / Vercel.
    */
-  googleFormUrl: process.env.NEXT_PUBLIC_GOOGLE_FORM_URL || "",
+  googleFormUrl:
+    process.env.NEXT_PUBLIC_GOOGLE_FORM_URL ||
+    "https://docs.google.com/forms/d/e/1FAIpQLScnNKuYCh80iE-9Ly8u43Krl2gVyfnLXoHKF1699oOrQlLf8Q/viewform?usp=header",
   coordinators: [
     {
       id: "01",
