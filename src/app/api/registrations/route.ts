@@ -36,7 +36,12 @@ export async function GET(request: NextRequest) {
       return NextResponse.json({ ...capacity, rows }, { status: 200 });
     }
 
-    return NextResponse.json(capacity, { status: 200 });
+    return NextResponse.json(capacity, {
+      status: 200,
+      headers: {
+        "Cache-Control": "no-store, no-cache, must-revalidate, max-age=0",
+      },
+    });
   } catch (err) {
     const message =
       err instanceof Error ? err.message : "Unable to load live registration data.";

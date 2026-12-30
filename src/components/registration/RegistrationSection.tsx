@@ -33,8 +33,8 @@ export function RegistrationSection() {
   useEffect(() => {
     fetchCapacity(false);
 
-    // Automatic polling every 10 seconds for live theatre synchronization
-    const timer = window.setInterval(() => fetchCapacity(true), 10000);
+    // Automatic polling every 5 seconds for live Google Sheet synchronization
+    const timer = window.setInterval(() => fetchCapacity(true), 5000);
 
     // Instant cross-tab sync when someone submits the trial form in a new tab
     let channel: BroadcastChannel | null = null;
