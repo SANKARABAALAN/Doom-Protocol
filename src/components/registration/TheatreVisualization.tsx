@@ -46,8 +46,8 @@ export function TheatreVisualization({
   const fillPct = Math.round((registeredCount / maxTeams) * 100);
 
   return (
-    <div className="relative mx-auto mt-12 w-full max-w-[820px]">
-      <div className="chamfer-card relative overflow-hidden border border-[#303938]/80 bg-gradient-to-b from-[#070d0a] via-[#040706] to-[#030504] px-5 pt-10 pb-12 shadow-[0_32px_90px_rgba(0,0,0,0.92)] sm:px-10 sm:pt-12 sm:pb-14">
+    <div className="relative mx-auto mt-10 w-full max-w-[820px] sm:mt-12">
+      <div className="chamfer-card relative overflow-hidden border border-[#303938]/80 bg-gradient-to-b from-[#070d0a] via-[#040706] to-[#030504] px-3 pt-8 pb-9 shadow-[0_32px_90px_rgba(0,0,0,0.92)] sm:px-10 sm:pt-12 sm:pb-14">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute top-0 left-1/2 h-[280px] w-[92%] -translate-x-1/2 rounded-full blur-[110px]"
@@ -96,13 +96,13 @@ export function TheatreVisualization({
             {rows.map((row, rowIdx) => (
               <div
                 key={row.label}
-                className="flex items-center gap-3 sm:gap-5"
+                className="flex items-center gap-1.5 sm:gap-5"
               >
-                <span className="font-tech w-4 text-center text-[10px] tracking-[0.2em] text-[#BFC6C5]/45">
+                <span className="font-tech w-3 text-center text-[8px] tracking-[0.1em] text-[#BFC6C5]/45 sm:w-4 sm:text-[10px] sm:tracking-[0.2em]">
                   {row.label}
                 </span>
 
-                <div className="grid flex-1 grid-cols-5 gap-2.5 sm:gap-4">
+                <div className="grid flex-1 grid-cols-5 gap-1.5 sm:gap-4">
                   {row.seats.map((seat, colIdx) => (
                     <TeamSeat
                       key={seat.slot}
@@ -113,7 +113,7 @@ export function TheatreVisualization({
                   ))}
                 </div>
 
-                <span className="font-tech w-4 text-center text-[10px] tracking-[0.2em] text-[#BFC6C5]/45">
+                <span className="font-tech w-3 text-center text-[8px] tracking-[0.1em] text-[#BFC6C5]/45 sm:w-4 sm:text-[10px] sm:tracking-[0.2em]">
                   {row.label}
                 </span>
               </div>

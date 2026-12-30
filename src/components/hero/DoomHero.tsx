@@ -268,18 +268,18 @@ export function DoomHero({ revealed }: DoomHeroProps) {
         className="pointer-events-none absolute inset-0 z-[12] bg-gradient-to-t from-[#030504] via-[#030504]/45 to-transparent lg:bg-gradient-to-l lg:from-[#030504]/90 lg:via-[#030504]/45 lg:to-transparent"
       />
 
-      {/* Layer 5: Metallic Event Title + Marvel-Trailer Countdown (Right / Center-Right) */}
-      <div className="relative z-20 mx-auto flex min-h-screen w-full max-w-[1440px] flex-col justify-end px-6 pt-28 pb-20 sm:px-10 lg:items-end lg:justify-center lg:py-24">
+      {/* Layer 5: Metallic Event Title (Centered on Mobile, Right-aligned on Desktop) */}
+      <div className="relative z-20 mx-auto flex min-h-screen w-full max-w-[1440px] flex-col items-center justify-end px-5 pt-24 pb-24 sm:px-10 lg:items-end lg:justify-center lg:py-24">
         <div
           ref={titleBlockRef}
-          className="w-full max-w-[700px] text-left lg:text-right"
+          className="w-full max-w-[700px] text-center lg:text-right"
           style={{ perspective: "900px" }}
         >
           {/* Monumental VALKYRIE Title */}
           <div className="relative overflow-hidden py-1">
             <h1
               aria-label="VALKYRIE"
-              className="font-display text-[clamp(3rem,8.4vw,6.8rem)] leading-[0.95] font-black tracking-[0.1em] uppercase"
+              className="font-display text-[clamp(2.25rem,8.4vw,6.8rem)] leading-[0.96] font-black tracking-[0.08em] uppercase sm:tracking-[0.1em]"
             >
               {EVENT_CONFIG.title.split("").map((letter, idx) => (
                 <span
@@ -298,12 +298,12 @@ export function DoomHero({ revealed }: DoomHeroProps) {
           </div>
 
           {/* Subtitle in Orbitron */}
-          <h2 className="hero-sub-reveal metallic-title-emerald font-tech mt-3 text-[clamp(1.1rem,2.6vw,2.1rem)] font-bold tracking-[0.28em] uppercase">
+          <h2 className="hero-sub-reveal metallic-title-emerald font-tech mt-3 text-[clamp(0.95rem,2.6vw,2.1rem)] font-bold tracking-[0.2em] uppercase sm:tracking-[0.28em]">
             {EVENT_CONFIG.subtitle}
           </h2>
 
           {/* Haunting Tagline — separate lines */}
-          <div className="hero-sub-reveal font-sans mt-4 space-y-1.5 text-sm font-medium tracking-[0.22em] text-[#d1dbd8] uppercase sm:text-base">
+          <div className="hero-sub-reveal font-sans mt-4 space-y-1.5 text-xs font-medium tracking-[0.16em] text-[#d1dbd8] uppercase sm:text-base sm:tracking-[0.22em]">
             <p>THE CHALLENGE HAS BEEN ISSUED.</p>
             <p className="text-[#00D878]/90">ONLY THE WORTHY WILL REMAIN.</p>
           </div>
@@ -311,16 +311,16 @@ export function DoomHero({ revealed }: DoomHeroProps) {
           {/* Event Details */}
           <div
             ref={metaRef}
-            className="mt-7 border-t border-[#00D878]/25 pt-6 lg:ml-auto lg:max-w-[580px]"
+            className="mx-auto mt-6 max-w-[440px] border-t border-[#00D878]/25 pt-5 lg:mr-0 lg:ml-auto lg:mt-7 lg:max-w-[580px] lg:pt-6"
           >
-            <div className="meta-reveal flex flex-col gap-2 lg:items-end">
-              <p className="font-tech text-base font-semibold tracking-[0.24em] text-[#e6eceb] sm:text-lg">
+            <div className="meta-reveal flex flex-col items-center gap-2 lg:items-end">
+              <p className="font-tech text-sm font-semibold tracking-[0.22em] text-[#e6eceb] sm:text-lg sm:tracking-[0.24em]">
                 {EVENT_CONFIG.date}
               </p>
-              <p className="font-tech text-[10px] tracking-[0.22em] text-[#BFC6C5]/85 uppercase sm:text-[11px]">
+              <p className="font-tech text-[10px] tracking-[0.16em] text-[#BFC6C5]/85 uppercase sm:text-[11px] sm:tracking-[0.22em]">
                 20 TEAMS. 4 MEMBERS EACH. ONE CHALLENGE.
               </p>
-              <p className="font-tech inline-flex items-center gap-2 text-[10px] tracking-[0.3em] text-[#00D878] uppercase sm:text-[11px]">
+              <p className="font-tech inline-flex items-center gap-2 text-[10px] tracking-[0.26em] text-[#00D878] uppercase sm:text-[11px] sm:tracking-[0.3em]">
                 <span className="h-1.5 w-1.5 rounded-full bg-[#00D878] shadow-[0_0_8px_#00D878]" />
                 {EVENT_CONFIG.entryFee}
               </p>

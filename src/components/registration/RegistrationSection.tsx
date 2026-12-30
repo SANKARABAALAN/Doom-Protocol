@@ -95,15 +95,15 @@ export function RegistrationSection() {
           </h2>
 
           {/* Large crisp counter in Orbitron */}
-          <div className="mt-7 inline-flex items-baseline gap-3 border-y border-[#00D878]/30 px-8 py-4">
-            <span className="font-tech text-4xl font-bold tracking-[0.1em] text-[#00D878] drop-shadow-[0_0_20px_rgba(0,216,120,0.5)] sm:text-6xl">
+          <div className="mt-7 inline-flex flex-wrap items-baseline justify-center gap-2 border-y border-[#00D878]/30 px-5 py-4 sm:gap-3 sm:px-8">
+            <span className="font-tech text-3xl font-bold tracking-[0.08em] text-[#00D878] drop-shadow-[0_0_20px_rgba(0,216,120,0.5)] sm:text-6xl sm:tracking-[0.1em]">
               {loading && !data ? "--" : paddedCount}
             </span>
-            <span className="font-tech text-xl text-[#BFC6C5]/60 sm:text-3xl">/</span>
-            <span className="font-tech text-2xl font-semibold tracking-[0.1em] text-[#BFC6C5] sm:text-4xl">
+            <span className="font-tech text-lg text-[#BFC6C5]/60 sm:text-3xl">/</span>
+            <span className="font-tech text-2xl font-semibold tracking-[0.08em] text-[#BFC6C5] sm:text-4xl sm:tracking-[0.1em]">
               {maxTeams}
             </span>
-            <span className="font-tech ml-2 text-[10px] tracking-[0.24em] text-[#BFC6C5]/80 uppercase sm:text-xs">
+            <span className="font-tech w-full text-center text-[10px] tracking-[0.24em] text-[#BFC6C5]/80 uppercase sm:ml-2 sm:w-auto sm:text-xs">
               Teams Claimed
             </span>
           </div>

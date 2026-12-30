@@ -26,38 +26,38 @@ export function GlobalHUD({ visible }: GlobalHUDProps) {
           : "bg-gradient-to-b from-[#030504]/85 via-[#030504]/30 to-transparent"
       }`}
     >
-      <div className="mx-auto flex max-w-[1440px] items-center justify-between px-5 py-3.5 sm:px-8">
+      <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-3 px-4 py-3 sm:px-8 sm:py-3.5">
         <a
           href="#hero"
-          className="group flex items-center gap-3 transition-opacity hover:opacity-95"
+          className="group flex shrink-0 items-center gap-2.5 transition-opacity hover:opacity-95 sm:gap-3"
         >
           {/* Doom face emblem logo */}
-          <span className="relative flex h-10 w-10 items-center justify-center overflow-hidden rounded-full border border-[#00D878]/45 bg-[#003B27]/35 shadow-[0_0_18px_rgba(0,216,120,0.22)]">
+          <span className="relative flex h-8 w-8 items-center justify-center overflow-hidden rounded-full border border-[#00D878]/45 bg-[#003B27]/35 shadow-[0_0_18px_rgba(0,216,120,0.22)] sm:h-10 sm:w-10">
             <img
               src="/assets/doom-logo-face.png"
               alt="Doom Emblem"
-              className="h-9 w-9 object-contain object-center transition-transform duration-300 group-hover:scale-110"
+              className="h-7 w-7 object-contain object-center transition-transform duration-300 group-hover:scale-110 sm:h-9 sm:w-9"
             />
           </span>
-          <span className="font-display text-sm font-bold tracking-[0.22em] text-[#e6eceb] uppercase sm:text-base">
+          <span className="font-display text-xs font-bold tracking-[0.18em] text-[#e6eceb] uppercase sm:text-base sm:tracking-[0.22em]">
             VALKYRIE
           </span>
-          <span className="font-tech hidden text-[10px] tracking-[0.24em] text-[#00D878]/80 sm:inline">
+          <span className="font-tech hidden text-[10px] tracking-[0.24em] text-[#00D878]/80 md:inline">
             // 04.01.2027
           </span>
         </a>
 
-        <nav className="font-sans flex items-center gap-5 text-[11px] font-medium tracking-[0.18em] text-[#BFC6C5]/85 uppercase sm:gap-8 sm:text-xs">
-          <a href="#rounds" className="transition-colors hover:text-[#00D878]">
+        <nav className="font-sans flex items-center gap-3.5 text-[10px] font-medium tracking-[0.14em] text-[#BFC6C5]/85 uppercase sm:gap-7 sm:text-xs sm:tracking-[0.18em]">
+          <a href="#rounds" className="whitespace-nowrap transition-colors hover:text-[#00D878]">
             Rounds
           </a>
-          <a href="#prizes" className="transition-colors hover:text-[#00D878]">
+          <a href="#prizes" className="whitespace-nowrap transition-colors hover:text-[#00D878]">
             Prizes
           </a>
-          <a href="#arena" className="transition-colors hover:text-[#00D878]">
+          <a href="#arena" className="hidden whitespace-nowrap transition-colors hover:text-[#00D878] sm:inline">
             Battlefield
           </a>
-          <a href="#contact" className="hidden transition-colors hover:text-[#00D878] sm:inline">
+          <a href="#contact" className="hidden whitespace-nowrap transition-colors hover:text-[#00D878] md:inline">
             Summon Council
           </a>
         </nav>

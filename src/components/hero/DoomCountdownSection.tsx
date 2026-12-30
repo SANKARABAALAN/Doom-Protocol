@@ -60,7 +60,7 @@ export function DoomCountdownSection() {
             The Protocol Has Begun
           </p>
         ) : (
-          <div className="mt-9 inline-flex flex-wrap items-center justify-center gap-4 border-y border-[#00D878]/35 bg-[#040907]/80 px-6 py-7 shadow-[0_0_50px_rgba(0,216,120,0.12)] backdrop-blur-sm sm:gap-8 sm:px-12 sm:py-9">
+          <div className="mt-8 grid w-full max-w-[680px] grid-cols-4 items-center gap-2 border-y border-[#00D878]/35 bg-[#040907]/80 px-3 py-6 shadow-[0_0_50px_rgba(0,216,120,0.12)] backdrop-blur-sm sm:mt-9 sm:flex sm:w-auto sm:justify-center sm:gap-8 sm:px-12 sm:py-9">
             {[
               { value: timeLeft.days, label: "DAYS" },
               { value: timeLeft.hours, label: "HOURS" },
@@ -68,16 +68,16 @@ export function DoomCountdownSection() {
               { value: timeLeft.seconds, label: "SECONDS" },
             ].map((unit, i) => (
               <React.Fragment key={unit.label}>
-                <div className="flex min-w-[68px] flex-col items-center sm:min-w-[100px]">
-                  <span className="metallic-title-emerald font-tech text-4xl font-extrabold tracking-[0.1em] sm:text-6xl">
+                <div className="flex flex-col items-center sm:min-w-[100px]">
+                  <span className="metallic-title-emerald font-tech text-2xl font-extrabold tracking-[0.06em] sm:text-6xl sm:tracking-[0.1em]">
                     {unit.value}
                   </span>
-                  <span className="font-tech mt-2 text-[9px] tracking-[0.34em] text-[#BFC6C5]/75 uppercase sm:text-[10px]">
+                  <span className="font-tech mt-1.5 text-[7px] tracking-[0.18em] text-[#BFC6C5]/75 uppercase sm:mt-2 sm:text-[10px] sm:tracking-[0.34em]">
                     {unit.label}
                   </span>
                 </div>
                 {i < 3 && (
-                  <span className="font-tech -mt-5 animate-pulse text-2xl text-[#00D878]/70 sm:text-4xl">
+                  <span className="font-tech -mt-5 hidden animate-pulse text-2xl text-[#00D878]/70 sm:inline sm:text-4xl">
                     :
                   </span>
                 )}
